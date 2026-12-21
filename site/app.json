@@ -1,7 +1,7 @@
 {
   "name": "Must I File 2026",
   "shortName": "Must I File",
-  "live": "https://humuhumu33.github.io/prism-must-i-file/",
+  "live": "https://trinityinvestor.github.io/prism-must-i-file/",
   "purpose": "Decides whether a US taxpayer must file a federal income tax return for tax year 2026. Send filing status, filers 65 or older, gross income, and three yes or no answers; it answers file, refund, none or review, and invalid for anything else.",
   "inputLabel": "status seniors gross dependent special payments",
   "placeholder": "single 0 50000 no no yes",
@@ -44,9 +44,9 @@
     },
     "build": {
       "id": "printed by prismpm verify in every pages run",
-      "url": "https://github.com/humuhumu33/prism-must-i-file/actions/workflows/pages.yml"
+      "url": "https://github.com/trinityinvestor/prism-must-i-file/actions/workflows/pages.yml"
     }
   },
-  "repository": "https://github.com/humuhumu33/prism-must-i-file",
-  "report": "https://github.com/humuhumu33/prism-must-i-file/blob/main/prism/SPEC.md"
+  "repository": "https://github.com/trinityinvestor/prism-must-i-file",
+  "report": "https://github.com/trinityinvestor/prism-must-i-file/blob/main/prism/SPEC.md"
 }
